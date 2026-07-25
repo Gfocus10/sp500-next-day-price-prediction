@@ -1,0 +1,14 @@
+# Large trained model — regenerate by re-running the notebook (exceeds GitHub's 100MB limit)
+Model/random_forest_next_close.pkl
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
